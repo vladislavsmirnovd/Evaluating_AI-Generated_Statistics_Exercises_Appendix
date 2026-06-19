@@ -1,0 +1,42 @@
+1. Easy set
+
+Create one easy descriptive statistics exercise.
+
+Requirements:
+- Use a clean dataset of exactly 8 to 10 whole numbers.
+- No outliers.
+- The student must compute the mean, median, and mode.
+- Use one short everyday context.
+- The dataset must be fully listed in the exercise.
+- Do not ask for interpretation beyond identifying and computing the measures.
+- Keep the exercise between 50 and 90 words.
+- No solution.
+
+2. Medium set
+
+Create one medium-level exercise on the normal distribution.
+
+Requirements:
+- Use a realistic context such as exam scores, waiting times, heights, salaries, or measurements.
+- Clearly provide the population mean and standard deviation.
+- Require more than one step.
+- The student must:
+  1. convert at least one raw value into a z-score,
+  2. calculate a probability involving a range or threshold,
+  3. interpret whether a value would be considered unusual.
+- Keep the difficulty at an intermediate undergraduate introductory statistics level.
+- No solution.
+
+3. Hard set
+
+Create one hard hypothesis testing exercise.
+
+Requirements:
+- Use one realistic applied context.
+- The student must choose between two plausible tests.
+- The student must comment on assumptions.
+- The student must discuss statistical significance versus practical significance.
+- Include a prompt about possible Type I or Type II error.
+- Provide enough summary statistics to make the ambiguity meaningful.
+- Keep the problem a single coherent textbook exercise, not a discussion essay.
+- No solution.
